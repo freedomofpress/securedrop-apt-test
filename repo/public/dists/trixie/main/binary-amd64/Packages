@@ -366,10 +366,10 @@ MD5sum: 8ab75ab455665bc9267aa8a79f2102af
 Description: This is the SecureDrop workstation SecureDrop Viewer Disposable VM template configuration package. This package provides dependencies and configuration for the Qubes SecureDrop workstation sd-viewer Template VM.
 
 Package: tor
-Version: 0.4.9.17-1~d13.trixie+1
+Version: 0.4.9.18-1~d13.trixie+1
 Architecture: amd64
 Maintainer: Peter Palfrader <weasel@debian.org>
-Installed-Size: 5924
+Installed-Size: 5931
 Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libevent-2.1-7t64 (>= 2.1.8-stable), liblzma5 (>= 5.1.1alpha+20120614), libseccomp2 (>= 0.0.0~20120605), libssl3t64 (>= 3.0.0), libsystemd0, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser, runit-helper (>= 2.14.0~), lsb-base
 Recommends: logrotate, tor-geoipdb, torsocks
 Suggests: mixmaster, torbrowser-launcher, socat, apparmor-utils, nyx, obfs4proxy
@@ -378,11 +378,11 @@ Breaks: runit (<< 2.1.2-51~)
 Homepage: https://www.torproject.org/
 Priority: optional
 Section: net
-Filename: pool/main/t/tor/tor_0.4.9.17-1~d13.trixie+1_amd64.deb
-Size: 2105756
-SHA256: 1d3bfd97d3e1f28c8d05acd266aaf64655ad234484627a0f88ef025d6e9a5a6f
-SHA1: d8bd57d3dc903ac7b73f3a5105814d6d17d210ee
-MD5sum: 2d7ac26fe0da91e3a1e996fdecd2fafc
+Filename: pool/main/t/tor/tor_0.4.9.18-1~d13.trixie+1_amd64.deb
+Size: 2108952
+SHA256: 99008736c3ff326c9e1f620758c6875c70e5fcf80955a069227ba3f0f584a589
+SHA1: b7189c680f5e4815cc5b08ce685719015eac6c9d
+MD5sum: bd897aa6a94a2e8888fac9405fad2f88
 Description: anonymizing overlay network for TCP
  Tor is a connection-based low-latency anonymous communication system.
  .
@@ -416,41 +416,41 @@ Description: anonymizing overlay network for TCP
 
 Package: tor-dbgsym
 Source: tor
-Version: 0.4.9.17-1~d13.trixie+1
+Version: 0.4.9.18-1~d13.trixie+1
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Peter Palfrader <weasel@debian.org>
-Installed-Size: 7528
-Depends: tor (= 0.4.9.17-1~d13.trixie+1)
+Installed-Size: 7536
+Depends: tor (= 0.4.9.18-1~d13.trixie+1)
 Breaks: tor-dbg (<< 0.3.1.5-alpha)
 Replaces: tor-dbg (<< 0.3.1.5-alpha)
 Priority: optional
 Section: debug
-Filename: pool/main/t/tor/tor-dbgsym_0.4.9.17-1~d13.trixie+1_amd64.deb
-Size: 5898088
-SHA256: 29ca9ffe2a62d6414dbe4ec9fb27d7a7e10c748a63f5892f99958c6ef9aca360
-SHA1: 2d5b94e6ba5b95a46c0f91a50ebba0cf1cb0ad63
-MD5sum: 6c3a1298858a7db2f9866c4c02952ead
+Filename: pool/main/t/tor/tor-dbgsym_0.4.9.18-1~d13.trixie+1_amd64.deb
+Size: 5904100
+SHA256: dfe669346c4e6f69453827eea3347ef91f8dd82c5b54c6c1899cd66809666895
+SHA1: c12932e4686f63c1dc7e6a64de697009d7cff18c
+MD5sum: 66174fde302ba34b1cd94e5553ac1d25
 Description: debug symbols for tor
-Build-Ids: 3b2dcc9c0f64c6274b77e4e5da147ec3e5e13362 899a80fd3deedc556ca5425badc5de8a93e28266 9172d10b7f907ad68fb58f1f3d32a5fe733f4540 f66fd24ca17a02e2814ef0a30a11d0113d7385c4
+Build-Ids: 0d4e938372990472e018ea3b996cba6e145a3b05 1605f3412e5d3142704d57ca56c3664545c51ed2 5dd278fec50e31d1887d6b639af4de76d1f39f0f d019a93975f2a57597cf54bad4a97c9fbbb5cbeb
 
 Package: tor-geoipdb
 Source: tor
-Version: 0.4.9.17-1~d13.trixie+1
+Version: 0.4.9.18-1~d13.trixie+1
 Architecture: all
 Maintainer: Peter Palfrader <weasel@debian.org>
-Installed-Size: 26190
-Depends: tor (>= 0.4.9.17-1~d13.trixie+1)
+Installed-Size: 26683
+Depends: tor (>= 0.4.9.18-1~d13.trixie+1)
 Breaks: tor (<< 0.2.4.8)
 Replaces: tor (<< 0.2.4.8)
 Homepage: https://www.torproject.org/
 Priority: optional
 Section: net
-Filename: pool/main/t/tor/tor-geoipdb_0.4.9.17-1~d13.trixie+1_all.deb
-Size: 2893312
-SHA256: 793457c6a30272d7160ea3fb64fb3c5b899893983658e900dc9592dfd7ec2ff8
-SHA1: 7f0d4d37b19dd0997ee90035f041807b94d023a6
-MD5sum: 3bf6d1f625fb1f979792a4ec610bd765
+Filename: pool/main/t/tor/tor-geoipdb_0.4.9.18-1~d13.trixie+1_all.deb
+Size: 2917712
+SHA256: 04cefdd1be7ca4f3443b566420fd7656f37da5df519c49bab65846a3ac99334e
+SHA1: 3a2ebf8e4a52589c49f23d620e29557cd01dd8f6
+MD5sum: 6e47f890f8639eccc1adf1a48b3e4cb2
 Description: GeoIP database for Tor
  This package provides a GeoIP database for Tor, i.e. it maps IPv4 addresses
  to countries.

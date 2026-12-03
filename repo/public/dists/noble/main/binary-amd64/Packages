@@ -690,10 +690,10 @@ Description: Installs the pre-packaged OSSEC server
  them to SecureDrop Admin.
 
 Package: tor
-Version: 0.4.9.17-1~noble+1
+Version: 0.4.9.18-1~noble+1
 Architecture: amd64
 Maintainer: Peter Palfrader <weasel@debian.org>
-Installed-Size: 5578
+Installed-Size: 5583
 Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libevent-2.1-7t64 (>= 2.1.8-stable), liblzma5 (>= 5.1.1alpha+20120614), libseccomp2 (>= 0.0.0~20120605), libssl3t64 (>= 3.0.0), libsystemd0, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), adduser, lsb-base
 Recommends: logrotate, tor-geoipdb, torsocks
 Suggests: mixmaster, torbrowser-launcher, socat, apparmor-utils, nyx, obfs4proxy
@@ -701,11 +701,11 @@ Conflicts: libssl0.9.8 (<< 0.9.8g-9)
 Homepage: https://www.torproject.org/
 Priority: optional
 Section: net
-Filename: pool/main/t/tor/tor_0.4.9.17-1~noble+1_amd64.deb
-Size: 1757488
-SHA256: 8ae3605f2d37ca94d483cafad730434417dd3f31f11a42c7e421788b5ebe91e0
-SHA1: 11f30de3a130eec7e2fa72fadcddfbf340efa767
-MD5sum: 047694bbc508f6d5b2a2540d14b30d25
+Filename: pool/main/t/tor/tor_0.4.9.18-1~noble+1_amd64.deb
+Size: 1760650
+SHA256: b891fa50131ea94f0fb02f9dd126f2c57805212de2ac4a1d32ea4e6d7e46ecdb
+SHA1: 91d5bafe70960ba626d3fd5f5143f1377eab5ea8
+MD5sum: 8e31741dd8f39d62f278416bc4cd3668
 Description: anonymizing overlay network for TCP
  Tor is a connection-based low-latency anonymous communication system.
  .
@@ -739,21 +739,21 @@ Description: anonymizing overlay network for TCP
 
 Package: tor-geoipdb
 Source: tor
-Version: 0.4.9.17-1~noble+1
+Version: 0.4.9.18-1~noble+1
 Architecture: all
 Maintainer: Peter Palfrader <weasel@debian.org>
-Installed-Size: 25641
-Depends: tor (>= 0.4.9.17-1~noble+1)
+Installed-Size: 26132
+Depends: tor (>= 0.4.9.18-1~noble+1)
 Breaks: tor (<< 0.2.4.8)
 Replaces: tor (<< 0.2.4.8)
 Homepage: https://www.torproject.org/
 Priority: optional
 Section: net
-Filename: pool/main/t/tor/tor-geoipdb_0.4.9.17-1~noble+1_all.deb
-Size: 2870998
-SHA256: 69ddb0202ff658760f044b18724a91e94b89c91d76917d28513748f0e8e1b42e
-SHA1: a1f1a08818879c61547b7facfb1ffe5a35461527
-MD5sum: 8e8ca133ea1cc1f85270a4eb413bf891
+Filename: pool/main/t/tor/tor-geoipdb_0.4.9.18-1~noble+1_all.deb
+Size: 2910768
+SHA256: c46739bdb221af2bc3a7488b5046a48db0abd447414a918031e5aedabf0874b0
+SHA1: 9dd8c62e967da981e2c38da8416f54ff2b9f0ec1
+MD5sum: a0bf7899290529c960d545d803dbd832
 Description: GeoIP database for Tor
  This package provides a GeoIP database for Tor, i.e. it maps IPv4 addresses
  to countries.
