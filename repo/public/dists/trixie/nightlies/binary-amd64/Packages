@@ -1,5 +1,5 @@
 Package: securedrop-admin
-Version: 2.17.0~rc1.dev20261206071001+trixie
+Version: 2.17.0~rc1.dev20261207071301+trixie
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 328005
@@ -7,34 +7,34 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), python3, sq, netcat-openbsd, tor, 
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop-admin/securedrop-admin_2.17.0~rc1.dev20261206071001+trixie_amd64.deb
-Size: 25044644
-SHA256: 4d72a478e2c356470a23fbb0ce0b8754fd38f90954fc624c6d6c8ad043e35f5d
-SHA1: 7f83f91ee228e3a89f6a7e01c6ebf51d56ec97c7
-MD5sum: d4964a037f62fa094c350d08c6a80e7f
+Filename: pool/nightlies/s/securedrop-admin/securedrop-admin_2.17.0~rc1.dev20261207071301+trixie_amd64.deb
+Size: 25044472
+SHA256: fd6815b788868e69eae53e8af5eb02ca23fc49614f175a54ef926948ee2c086b
+SHA1: 04d82255365e5f8cddb41f18ca84a865b64e750b
+MD5sum: 31befdc5848fba510345df6957684e2e
 Description: SecureDrop server administration utility
 
 Package: securedrop-admin-dbgsym
 Source: securedrop-admin
-Version: 2.17.0~rc1.dev20261206071001+trixie
+Version: 2.17.0~rc1.dev20261207071301+trixie
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 2570
-Depends: securedrop-admin (= 2.17.0~rc1.dev20261206071001+trixie)
+Depends: securedrop-admin (= 2.17.0~rc1.dev20261207071301+trixie)
 Priority: optional
 Section: debug
-Filename: pool/nightlies/s/securedrop-admin/securedrop-admin-dbgsym_2.17.0~rc1.dev20261206071001+trixie_amd64.deb
+Filename: pool/nightlies/s/securedrop-admin/securedrop-admin-dbgsym_2.17.0~rc1.dev20261207071301+trixie_amd64.deb
 Size: 888188
-SHA256: ce8556438c836424ecfad8ac885d8cb51819c09bd9d60fdd02c9802cad3c68cd
-SHA1: 246a6a249dffa0f7bfdf799d069a0f304426cc40
-MD5sum: 0cbba1c81dd9de3fa7f6ea479cf524c0
+SHA256: 8fbf45057bac0710c1cb856d573e0ad0874c2a284b7a84305a0856f059eccaff
+SHA1: 63a8a751008e8884143d220dfb4d5e3973d825b5
+MD5sum: fcbda85cde2dd54d1c567be8d272801a
 Description: debug symbols for securedrop-admin
 Build-Ids: 832314f3dbb9eaa859ce0fe0bb679a0a72f53eb3 a747c43900b776fe781bc343932d6e8d99e03b10 e1d3e60e06852caf7b7bc7b387feb018f4b38108 f3c2560c4fcef090983e4895669f7a42f225659c
 
 Package: securedrop-admin-qubes
 Source: securedrop-admin
-Version: 2.17.0~rc1.dev20261206071001+trixie
+Version: 2.17.0~rc1.dev20261207071301+trixie
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 38
@@ -42,11 +42,11 @@ Depends: qubes-vm-recommended, xfce4-terminal, securedrop-admin, torbrowser-laun
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop-admin/securedrop-admin-qubes_2.17.0~rc1.dev20261206071001+trixie_amd64.deb
+Filename: pool/nightlies/s/securedrop-admin/securedrop-admin-qubes_2.17.0~rc1.dev20261207071301+trixie_amd64.deb
 Size: 4876
-SHA256: 1506b27090024318b6f2fb91f18623ff7bf59fee301029fb86e2595c9a0f8bce
-SHA1: 5ec3960f7595702be283c3d8891740ddd91766d5
-MD5sum: 2f50ab135fc292d577119c7f4d3d616b
+SHA256: 19eccd4edb7e361c072e819e625f4ae2ed9a223e7f05c8e5ca0be40be2b0b9ff
+SHA1: d55aad5a343110bac504cda8f2bbc6001882cbb6
+MD5sum: 3e4fed3037f7c8a2b01398c321316cba
 Description: Metapackage for using SecureDrop admin tools on Qubes
 
 Package: securedrop-app
