@@ -1,6 +1,6 @@
 Package: securedrop-app-code
 Source: securedrop
-Version: 2.17.0~rc1.dev20261218071033+noble
+Version: 2.17.0~rc1.dev20261218193741+noble
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 69773
@@ -10,35 +10,35 @@ Replaces: libapache2-mod-wsgi, supervisor
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop/securedrop-app-code_2.17.0~rc1.dev20261218071033+noble_amd64.deb
-Size: 14463196
-SHA256: 92c9384a83f2bc6f930f9632eb040d5fe4f09b576ea97d58d7106320397b06a4
-SHA1: 1dcd55f7b3f0ac5de55208657fe08046a5cabe7f
-MD5sum: d4dc7375019b9dd8e4a7804fcd11ec32
+Filename: pool/nightlies/s/securedrop/securedrop-app-code_2.17.0~rc1.dev20261218193741+noble_amd64.deb
+Size: 14461310
+SHA256: 9040233dfb029ea088d5a2bdf0360be6c93af7e0544a795a39373fa732dfa778
+SHA1: 197ec1a8da13c1ec9f7af031ecde5e90e42b17a9
+MD5sum: 65d42b70cac4e8d5300e479807ea79ba
 Description: SecureDrop application code, dependencies, Apache configuration, systemd services, and AppArmor profiles. This package will put the AppArmor profiles in enforce mode.
 
 Package: securedrop-app-code-dbgsym
 Package-Type: ddeb
 Source: securedrop
-Version: 2.17.0~rc1.dev20261218071033+noble
+Version: 2.17.0~rc1.dev20261218193741+noble
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 2874
-Depends: securedrop-app-code (= 2.17.0~rc1.dev20261218071033+noble)
+Depends: securedrop-app-code (= 2.17.0~rc1.dev20261218193741+noble)
 Priority: optional
 Section: debug
-Filename: pool/nightlies/s/securedrop/securedrop-app-code-dbgsym_2.17.0~rc1.dev20261218071033+noble_amd64.deb
-Size: 1024612
-SHA256: bb2db46baa0d376114b1142549bba48ea3d0ad3b1e7a5bb38d19a7c33bd824fd
-SHA1: f9eeed189790612c653ba90d12663649e3482fd3
-MD5sum: 5dd0fb2ba402a9fe7e606c076d4f498b
+Filename: pool/nightlies/s/securedrop/securedrop-app-code-dbgsym_2.17.0~rc1.dev20261218193741+noble_amd64.deb
+Size: 1026952
+SHA256: de16b456636deab0d4c691365058159272b46a325e4791650aa715d737dfa9b1
+SHA1: bc42cf08d5c357211b6a56175df95fc2c95eb021
+MD5sum: 4680bf288084486df26aa2d2d9be5bec
 Description: debug symbols for securedrop-app-code
-Build-Ids: 11878402722f0c7b49e935c574e2e64a46ba0b29 653ca146709f2496356062576aa4d5e91528ce8b 84478928ddb32e21949667132480ac51a12fe446 8cb19c9b5cc3c72f980b101b7cf2c867e30532b5 8e26cd4f4decb5c2007f47a5a4371d2a93ad3bcf 9d2139bb76d7ab18579714c403a2330b01f556eb bbe63c85f6c6eb747b1095c1dbc1f9d232a79ce8 c0305120787b2fa33fcb26ee3888f481444233e1 c73e52a23d9a23f7828990cec542b7a1a3417354 ca39fa09e8e2db6d2c0dd422adf0f657c0c87320 f6d4cf2d062dedb00c330a4b622c8e9f16e96eee
+Build-Ids: 0744d90261f65dd21fec8efa87b7791c96e0964b 1ba4dd54ad813e6965be0cfa2b5ef897b66552ba 242531640ca8487cf170dd07a299abcebe42a248 4f65e23c3be2733b4890279ef6870590f45cc80b 75522a838ddaed98c5ccec6ef2a26b36665eb6d7 835339218681744a1c49f697ad297534323c669c 896177c88a7d9c4848db9e56e501b3c26af588a0 94e44bc61b3abb193b45d8e58a23e382b651590b 96d48d6e81046df044be8c843dcb5b9a5872fac6 af4ce0abb5b433522700fdfac329c9df5dd60764 d92024ad22f8c45a54da012035b121a331c4fc8f
 
 Package: securedrop-config
 Source: securedrop
-Version: 2.17.0~rc1.dev20261218071033+noble
+Version: 2.17.0~rc1.dev20261218193741+noble
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 36
@@ -46,17 +46,17 @@ Depends: systemd-hwe-hwdb, unattended-upgrades, update-notifier-common
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop/securedrop-config_2.17.0~rc1.dev20261218071033+noble_amd64.deb
-Size: 6764
-SHA256: da3b905c0f5da897c39becc3570924fd6808525ab0555336cd69c8b513255a9a
-SHA1: 6790ae9266614b528ea4c412afca09c9c4359627
-MD5sum: d84ad3e3b4ee5dc9fe6f455ce73cc847
+Filename: pool/nightlies/s/securedrop/securedrop-config_2.17.0~rc1.dev20261218193741+noble_amd64.deb
+Size: 6756
+SHA256: beef33fc9eb9521d937dad6326bfb411aac503fb91d2ca2133d965622009e92d
+SHA1: 7e94e9f27fc866ff0af17f8ffbf8fbec4bed96e8
+MD5sum: e6cb377fd890052553da09029599095d
 Description: Establishes baseline system state for running SecureDrop.
  Configures apt repositories.
 
 Package: securedrop-keyring
-Source: securedrop (2.17.0~rc1.dev20261218071033+noble)
-Version: 0.2.2+2.17.0~rc1.dev20261218071033+noble
+Source: securedrop (2.17.0~rc1.dev20261218193741+noble)
+Version: 0.2.2+2.17.0~rc1.dev20261218193741+noble
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 17
@@ -64,16 +64,16 @@ Depends: gnupg
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop/securedrop-keyring_0.2.2+2.17.0~rc1.dev20261218071033+noble_all.deb
-Size: 7624
-SHA256: 3aeba2b98a5878285dd410f35724659f0ffe6438d5fb11cd660e5008d8159df6
-SHA1: b4f13518054e70fdbf8adfd9c21c6864e5a4376d
-MD5sum: 0ae16f4f95fadc5b34cd723ac0d8edf0
+Filename: pool/nightlies/s/securedrop/securedrop-keyring_0.2.2+2.17.0~rc1.dev20261218193741+noble_all.deb
+Size: 7628
+SHA256: 3ac5854f067311e21800c07eae726a8603b770959ab7ae7ae8ff3a0f00af63ff
+SHA1: 58ca9f5670d20a6cba007ab8ae7716aea545230f
+MD5sum: a6c406800ef03377f7a3f1c2da228996
 Description: Provides an apt keyring for SecureDrop-related packages, so the master signing key used for SecureDrop packages can be updated via apt.
 
 Package: securedrop-ossec-agent
-Source: securedrop (2.17.0~rc1.dev20261218071033+noble)
-Version: 3.6.0+2.17.0~rc1.dev20261218071033+noble
+Source: securedrop (2.17.0~rc1.dev20261218193741+noble)
+Version: 3.6.0+2.17.0~rc1.dev20261218193741+noble
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 24
@@ -83,18 +83,18 @@ Replaces: ossec-agent
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop/securedrop-ossec-agent_3.6.0+2.17.0~rc1.dev20261218071033+noble_all.deb
+Filename: pool/nightlies/s/securedrop/securedrop-ossec-agent_3.6.0+2.17.0~rc1.dev20261218193741+noble_all.deb
 Size: 5314
-SHA256: 9df94718f3dd4cc1d3c8e46104f316d2b2664521ba8f35656cb6da09380d5f79
-SHA1: 610956677c415b0a4cf78f6016381b9c41b0c254
-MD5sum: db3e39d6976e3ed2e7e3ee69f45e6ea9
+SHA256: 707736a5c226fce89cde963b3adf8c1ec2a10f7a15fc4d96ec99968988e162a7
+SHA1: 23af088e7083f16f64bb82fad17ce944b41c28ac
+MD5sum: cbfc59babc5ad82843ade834ea0a1886
 Description: Installs the securedrop pre-configured OSSEC agent
  This package installs an OSSEC agent pre-configured for the
  SecureDrop app server.
 
 Package: securedrop-ossec-server
-Source: securedrop (2.17.0~rc1.dev20261218071033+noble)
-Version: 3.6.0+2.17.0~rc1.dev20261218071033+noble
+Source: securedrop (2.17.0~rc1.dev20261218193741+noble)
+Version: 3.6.0+2.17.0~rc1.dev20261218193741+noble
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 42
@@ -104,11 +104,11 @@ Replaces: ossec-server
 Homepage: https://securedrop.org
 Priority: optional
 Section: web
-Filename: pool/nightlies/s/securedrop/securedrop-ossec-server_3.6.0+2.17.0~rc1.dev20261218071033+noble_all.deb
-Size: 9768
-SHA256: ad360e64bd9d1f677d5fc1aeb282ba321af797cab8ea994f8a354b6cfa2ed43f
-SHA1: 21366c693863212ef7f2bc132f3aeb971b47aebc
-MD5sum: 816c98fb81614b41f4e7f49bc75a9036
+Filename: pool/nightlies/s/securedrop/securedrop-ossec-server_3.6.0+2.17.0~rc1.dev20261218193741+noble_all.deb
+Size: 9770
+SHA256: f3145a6f1577839c70b0cadafcb7e43582a82175c98c879872f7c801597eb2db
+SHA1: 741eb8d6f444a28cc83ddf84421db32f05fdcd47
+MD5sum: 40ea925ce386ba63e61bf2d2cd292aee
 Description: Installs the pre-packaged OSSEC server
  This package installs an OSSEC server pre-configured for the
  SecureDrop mon server. It is configured to email all alerts to
