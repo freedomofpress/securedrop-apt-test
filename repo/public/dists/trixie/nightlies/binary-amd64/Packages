@@ -51,7 +51,7 @@ Description: Metapackage for using SecureDrop admin tools on Qubes
 
 Package: securedrop-app
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 349686
@@ -61,16 +61,16 @@ Replaces: securedrop-client
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-app_1.9.0~alpha.dev20261229061018+trixie_amd64.deb
-Size: 106209736
-SHA256: 039c0723123ddcd26ed024c1cf05c10797fe52c6622a383b24101f56a2d0a8ff
-SHA1: f4c797f63464b3cacdca812da33b5b1105ffb1bf
-MD5sum: 957cf93f4e1ac961a4d125202f11cf46
+Filename: pool/nightlies/s/securedrop-client/securedrop-app_1.9.0~alpha.dev20261230061022+trixie_amd64.deb
+Size: 106209732
+SHA256: 3ffadf0663992eb08d883448f15be17d49cdbb87509685c085b7e4aec8c7d890
+SHA1: bb41f46cb44a07321e8dc414295f987339f3dc57
+MD5sum: ce2ea6c6618ddf7d97aab65182f173be
 Description: SecureDrop Inbox for journalists
 
 Package: securedrop-export
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 5515
@@ -79,11 +79,11 @@ Breaks: printer-driver-brlaser, printer-driver-hpcups, xpp
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-export_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 1080124
-SHA256: c3e39ae55b4b5005562c40f9ff3d89e3b634845eb6ac475e612b42514ec9468f
-SHA1: a11b0ca3d240058d8a06fa93968257e5d965e64f
-MD5sum: c9afc1b0aa8815ee61541c49bf13629d
+Filename: pool/nightlies/s/securedrop-client/securedrop-export_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 1080116
+SHA256: d90d00aa3b203dbaccf3c1362ba6615a491a3b69b23089b7dbeee495f67f0f28
+SHA1: 3d782b91bd8a7e88189fd228fd8425f24e5c0fd6
+MD5sum: c6154ff165f6b40fe31b01b26dd722c9
 Description: Submission export scripts for SecureDrop Workstation
  This package provides scripts used by the SecureDrop Qubes Workstation to
  export submissions from the client to external storage, via the sd-export
@@ -91,7 +91,7 @@ Description: Submission export scripts for SecureDrop Workstation
 
 Package: securedrop-gpg-config
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 28
@@ -99,32 +99,32 @@ Depends: qubes-gpg-split
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-gpg-config_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 5488
-SHA256: 8ea6c6ccb3d4a6edab1676448639c3e919fd37c31b5a635af4cbf30af0fd948c
-SHA1: 17064802eece24a988dab6a5c40c784fc7a55a48
-MD5sum: 14c78daa5ddeb5d84097dad283c59f5c
+Filename: pool/nightlies/s/securedrop-client/securedrop-gpg-config_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 5480
+SHA256: c0673e95730c4987e054b1802296470404dac21e303916acac52165abd47b38e
+SHA1: 4e85c2e9ced4c8cd1a58169b94b7d83758cd6a71
+MD5sum: 83e80342c5c3455162f6d5aa14ea60e6
 Description: Configures a GPG backend for use in the Qubes split-GPG context
 
 Package: securedrop-keyring
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 24
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-keyring_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 10404
-SHA256: 666baa06cf5d22778dda4ce430a41db0be978e9e51cf57c9fcd92fba0a53f259
-SHA1: c9a8eb7b57b6367ed2ab6ea2186c884529ed4bdf
-MD5sum: 2c132d32a652b623dee0a04237c2dd31
+Filename: pool/nightlies/s/securedrop-client/securedrop-keyring_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 10400
+SHA256: 3fb6acdd25d1f995c76f66c02b27f2a8e19904991da84fe21c19d0ceab145a97
+SHA1: 99169470d757f3593635a288e2f7e0e8ec7a92b9
+MD5sum: 147d39532b5d772464bae0801b57f31d
 Description: Provides an apt keyring for SecureDrop-related packages, so the master signing key used for SecureDrop packages can be updated via apt.
 
 Package: securedrop-log
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 5191
@@ -132,18 +132,18 @@ Depends: python3-redis
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-log_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 1005992
-SHA256: 46ab06655cd054817113171a4c0908a99239e9c0845a9d3d10bfbd958043dc1b
-SHA1: e915326a7005c9446f8d6d85b0d2aeeb31ad78d4
-MD5sum: 93bffc5140512a61ec74e0650e89f076
+Filename: pool/nightlies/s/securedrop-client/securedrop-log_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 1005980
+SHA256: 3aeb9894ff513f5ad50d1b7f1d01c9e683f74484432b5168cf55183e264d1bed
+SHA1: 814fd18139392bc6cafa0b90f952547cb78136ed
+MD5sum: 5296ac8a940a68d7d0d9e7d44dbc3e30
 Description: Python module and qrexec service to store logs for SecureDrop Workstation
  This package provides Python module and qrexec service files to create a logging VM in
  SecureDrop Workstation project in Qubes.
 
 Package: securedrop-proxy
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 4822
@@ -151,35 +151,35 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), tor, libqub
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-proxy_1.9.0~alpha.dev20261229061018+trixie_amd64.deb
-Size: 1407188
-SHA256: 15cbc0b63b6121f0fd3c92675a822edafe9c2a3847b3fc3d88f4052806ab37ff
-SHA1: 0c803074144fcb42b201c2e83168f40f66ab966d
-MD5sum: 87f474e0539469c2e4dff3825ac456a5
+Filename: pool/nightlies/s/securedrop-client/securedrop-proxy_1.9.0~alpha.dev20261230061022+trixie_amd64.deb
+Size: 1407180
+SHA256: 928bec9e614989380e4c6670e2d6ed46c791ee93eee8912573009d2816b1db42
+SHA1: 6ed039db19869495d2d59376ebe4adda6d7be68c
+MD5sum: 22dd8078cc8c057b3f0cdda77cec3bf1
 Description: This is securedrop Qubes proxy service
  This package provides the network proxy on Qubes to talk to the SecureDrop server.
 
 Package: securedrop-proxy-dbgsym
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 17318
-Depends: securedrop-proxy (= 1.9.0~alpha.dev20261229061018+trixie)
+Depends: securedrop-proxy (= 1.9.0~alpha.dev20261230061022+trixie)
 Priority: optional
 Section: debug
-Filename: pool/nightlies/s/securedrop-client/securedrop-proxy-dbgsym_1.9.0~alpha.dev20261229061018+trixie_amd64.deb
+Filename: pool/nightlies/s/securedrop-client/securedrop-proxy-dbgsym_1.9.0~alpha.dev20261230061022+trixie_amd64.deb
 Size: 16502348
-SHA256: 91d26e8cffc96936add37872e846dade4d6bb84502bf311915315f7dc8d87d54
-SHA1: 2cc2a218d2fa89046f80fa63031eb2673327ed27
-MD5sum: f7e401a40f83df8a91d37a3ed9d0d6bd
+SHA256: a121264cb1164ceb33195e8b65ad15d49a6b354f2d8b8a8627a2eecf3ec8f958
+SHA1: 0be86ae689ff1c145bf6d82f6d612ebd35aa5896
+MD5sum: 052882d8ad6e70654c94e8d67b238e55
 Description: debug symbols for securedrop-proxy
 Build-Ids: c6957c863918703371c53d331fea6726efdad9d6
 
 Package: securedrop-vault
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 28
@@ -187,17 +187,17 @@ Depends: keepassxc-minimal
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-vault_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 9584
-SHA256: 8af069b5de43c41921b88d3339d8a4f54654d101e80ed0daa32ee4484ef17295
-SHA1: cf96197351e067acc5561a67ba12a05164159592
-MD5sum: 73bf72cc297c3c953d61607b571e48e5
+Filename: pool/nightlies/s/securedrop-client/securedrop-vault_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 9572
+SHA256: b9487bf0cc0b6b165dfca5baa4f272f54bbbc95db5e4a87fe696907bad8cb6fe
+SHA1: 527842788928e995016fad41166347f3aa3150b4
+MD5sum: 8c6ac0d331eb4ff68ca51af415827a7f
 Description: This package provides a KeePassXC database template that is copied to the
  journalist vault VM on boot, if one does not exist yet.
 
 Package: securedrop-workstation-config
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 59
@@ -205,17 +205,17 @@ Depends: python3-qubesdb, rsyslog, mailcap, apparmor, nautilus, securedrop-keyri
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-workstation-config_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 9476
-SHA256: b16b03f8d541498eddbdb2ea545c1fc11b071f94033d3bf9babc62e7989f0b43
-SHA1: e740805502ed99ef816ebc1f1c0580574599f34a
-MD5sum: ec2047bd5dfbfdd847691dad9a56a5f7
+Filename: pool/nightlies/s/securedrop-client/securedrop-workstation-config_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 9472
+SHA256: 8b2f7fe15c6ba95e8a12d8beda9271f1abf4ee1485a155b8cdee88b28a9ed328
+SHA1: 9aede1d7c2dfd6cd628d6689fea37ca56cd2a865
+MD5sum: f9521bdfa6d8b287ad1a4cf304ab9537
 Description: This is the SecureDrop workstation template configuration package.
  This package provides dependencies and configuration for the Qubes SecureDrop workstation VM Templates.
 
 Package: securedrop-workstation-viewer
 Source: securedrop-client
-Version: 1.9.0~alpha.dev20261229061018+trixie
+Version: 1.9.0~alpha.dev20261230061022+trixie
 Architecture: all
 Maintainer: SecureDrop Team <securedrop@freedom.press>
 Installed-Size: 13
@@ -223,10 +223,10 @@ Depends: securedrop-workstation-config, securedrop-workstation-grsec, apparmor-p
 Homepage: https://github.com/freedomofpress/securedrop-client
 Priority: optional
 Section: unknown
-Filename: pool/nightlies/s/securedrop-client/securedrop-workstation-viewer_1.9.0~alpha.dev20261229061018+trixie_all.deb
-Size: 4132
-SHA256: 1d179cf1f5d3ea03e735ae888a5bd9cae7f3401dbe5e0312cdd22a6d7ac5d6c1
-SHA1: cd1ee6f7f9c83efa9ce91c0672e5ab205a567546
-MD5sum: 60f042cf4edf39a90270e5b087053f22
+Filename: pool/nightlies/s/securedrop-client/securedrop-workstation-viewer_1.9.0~alpha.dev20261230061022+trixie_all.deb
+Size: 4124
+SHA256: 6949d18b678abdf6d22ca79ef19c943fbd2c139b548f6585bbb6dc43225480c0
+SHA1: ac6de670a7e5a565d242d36e9ce30853d2b3353a
+MD5sum: b654372c335a6a027a70a7ef9de38948
 Description: This is the SecureDrop workstation SecureDrop Viewer Disposable VM template configuration package. This package provides dependencies and configuration for the Qubes SecureDrop workstation sd-viewer Template VM.
 
